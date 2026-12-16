@@ -6127,6 +6127,17 @@
         }
       }
     },
+    "Close Window" : {
+      "comment" : "Window action",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close Window"
+          }
+        }
+      }
+    },
     "Color" : {
       "comment" : "Section header shown in settings",
       "localizations" : {
